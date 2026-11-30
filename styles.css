@@ -388,6 +388,10 @@ footer p {
     opacity: 0.35;
 }
 
+.segment-header--spaced {
+    margin-top: 2.25rem;
+}
+
 .weeks-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
