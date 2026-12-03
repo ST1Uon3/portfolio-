@@ -338,10 +338,10 @@ footer p {
   flex: 1;
 }
 
-/* ==========================================================================
+/* ===============================================================================================
    SECCIÓN DE ESTILOS DE PÁGINAS DE CATEGORÍAS
-   (algorithmics, artificial-intelligence, software-development y team-leader.html)
-   ========================================================================== */
+   (algorithmics, artificial-intelligence, data-analysis software-development y team-leader.html)
+   =============================================================================================== */
 
 .btn-back {
   display: inline-block;
@@ -490,6 +490,12 @@ footer p {
   text-transform: uppercase;
   padding: 0.2rem 0.75rem;
   border-radius: 20px;
+}
+
+
+/* Ajuste de data-analysis para que las dos tarjetas no se estiren demasiado */
+.weeks-grid--two {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 380px));
 }
 
 /* ==========================================================================
