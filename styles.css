@@ -338,10 +338,10 @@ footer p {
   flex: 1;
 }
 
-/* ===============================================================================================
+/* =====================================================================================================================
    SECCIÓN DE ESTILOS DE PÁGINAS DE CATEGORÍAS
-   (algorithmics, artificial-intelligence, data-analysis software-development y team-leader.html)
-   =============================================================================================== */
+   (algorithmics, artificial-intelligence, data-analysis software-development, team-leader.html y technical-tests.html)
+   ===================================================================================================================== */
 
 .btn-back {
   display: inline-block;
@@ -492,6 +492,11 @@ footer p {
   border-radius: 20px;
 }
 
+/* Evita que una sola tarjeta se estire a todo el ancho en escritorio */
+.weeks-grid--single {
+  grid-template-columns: minmax(280px, 420px);
+  justify-content: center;
+}
 
 /* Ajuste de data-analysis para que las dos tarjetas no se estiren demasiado */
 .weeks-grid--two {
@@ -514,6 +519,24 @@ footer p {
   .projects-grid,
   .info-grid,
   .weeks-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .main-wrapper {
+    padding: 1.8rem 1rem 3rem;
+  }
+
+  .titulo .h {
+    font-size: 1.8rem;
+  }
+
+  .projects-grid,
+  .info-grid,
+  .weeks-grid,
+  .weeks-grid--two,
+  .weeks-grid--single {
     grid-template-columns: 1fr;
   }
 }
